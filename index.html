@@ -2,14 +2,14 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="robots" content="noindex,nofollow" />
+    <!-- <meta name="robots" content="noindex,nofollow" /> -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>やすらぎ整体院|デモサイトです</title>
     <meta
       name="description"
       content="宝塚市のやすらぎ整体院です。体の不調に向き合い、根本から整えます。"
     />
-    <!-- google fonts -->
+    <!-- google fonts =========================-->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,18 +21,16 @@
       rel="stylesheet"
     />
 
-    <!-- css/favicon -->
-    <link rel="stylesheet" href="assets/css/reset.css" />
-    <link rel="stylesheet" href="assets/css/variable.css" />
+    <!-- css/favicon =========================-->
+    <link rel="stylesheet" href="reset.css" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="responsive.css" />
     <link
       rel="icon"
-      href="assets/img/favicon-32x32.png"
+      href="img/favicon-32x32.png"
       type="image/png"
       sizes="32x32"
     />
-    <!-- 構造化データ -->
+    <!-- 構造化データ =========================-->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -63,10 +61,10 @@
         ]
       }
     </script>
-    <!-- Google Analyticsのタグを貼る場所 -->
+    <!-- Google Analytics ========================= -->
   </head>
   <body>
-    <!--header -->
+    <!--header =============-->
     <header class="header">
       <h1 class="logo"><a href="#">やすらぎ整体院 </a></h1>
       <button
@@ -91,10 +89,25 @@
         </ul>
       </nav>
     </header>
-    <!--main -->
+    <!--main ============-->
     <main>
-      <!-- hero -->
+      <!-- hero ============-->
       <div class="hero">
+        <picture>
+          <source
+            media="(min-width:768px)"
+            srcset="img/mainvisual.webp"
+            width="1920"
+            height="1282"
+          />
+          <img
+            src="img/mainvisual-sp.webp"
+            alt="肩をもみほぐす施術をしている"
+            width="700"
+            height="467"
+            fetchpriority="high"
+          />
+        </picture>
         <div class="wrapper">
           <div class="inner">
             <p class="section-label">兵庫県宝塚市 / 整体・骨盤矯正</p>
@@ -102,8 +115,12 @@
               からだの<span>根本</span>から、<br />毎日をもっと楽に。
             </p>
             <p>
-              肩こり・腰痛・骨盤のゆがみ…その「なんとなく不調」を、<br />
-              丁寧なカウンセリングと整体でひとつひとつ解消します。<br />
+              肩こり・腰痛・骨盤のゆがみ…その「なんとなく不調」を、<br
+                class="pc-only"
+              />
+              丁寧なカウンセリングと整体でひとつひとつ解消します。<br
+                class="pc-only"
+              />
               1日6名の完全予約制で、ゆっくりと向き合います。
             </p>
             <div class="button">
@@ -115,7 +132,7 @@
           </div>
         </div>
       </div>
-      <!-- concept -->
+      <!-- concept ============-->
       <section id="concept" class="bg-white concept">
         <div class="wrapper">
           <p class="section-label">理念</p>
@@ -152,7 +169,7 @@
           </ul>
         </div>
       </section>
-      <!-- price -->
+      <!-- price ============-->
       <section id="price" class="price wrapper">
         <p class="section-label">料金</p>
         <br />
@@ -203,7 +220,7 @@
           </li>
         </ul>
       </section>
-      <!-- voice -->
+      <!-- voice ============-->
       <section class="voice bg">
         <div class="wrapper">
           <p class="section-label">お客様の声</p>
@@ -234,7 +251,7 @@
           </ul>
         </div>
       </section>
-      <!-- profile -->
+      <!-- profile ============-->
 
       <section id="profile" class="profile wrapper">
         <p class="section-label">院長紹介</p>
@@ -242,7 +259,7 @@
         <h2 class="title">心と体に向き合う<br />整体師として</h2>
         <div class="grid grid2">
           <div class="image">
-            <img src="assets/img/nurse_man.webp" alt="院長のイラスト" />
+            <img src="img/nurse_man.webp" alt="院長のイラスト" />
           </div>
           <div>
             <h3>田中誠一<br /><span>SEIICHI TANAKA / 院長・整体師</span></h3>
@@ -264,7 +281,7 @@
           </div>
         </div>
       </section>
-      <!-- access -->
+      <!-- access ============-->
 
       <section id="access" class="access">
         <div class="wrapper">
@@ -273,11 +290,12 @@
           <h2 class="title">ご来院方法</h2>
           <p>宝塚駅から徒歩7分。駐車場2台完備。</p>
           <div class="grid grid2">
-            <div class="map grid">
+            <div class="map">
               <iframe
+                title="map"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6551.649206451462!2d135.3357200461163!3d34.810354350414954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000f4594ecd0f71%3A0x363548a82c71c148!2z44CSNjY1LTA4NDUg5YW15bqr55yM5a6d5aGa5biC5qCE55S6!5e0!3m2!1sja!2sjp!4v1794453818577!5m2!1sja!2sjp"
                 width="600"
-                height="450"
+                height="400"
                 style="border: 0"
                 allowfullscreen=""
                 loading="lazy"
@@ -301,7 +319,7 @@
           </div>
         </div>
       </section>
-      <!-- reservation -->
+      <!-- reservation ============-->
 
       <section id="reservation" class="reservation wrapper">
         <p class="section-label">ご予約・お問い合わせ</p>
@@ -314,7 +332,7 @@
         </div>
       </section>
     </main>
-    <!-- footer -->
+    <!-- footer ============-->
     <footer class="footer">
       <p class="attention">
         ※本サイトは架空の店舗を想定して制作したポートフォリオ作品です。実在する店舗ではありません。
